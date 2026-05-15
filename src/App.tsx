@@ -1,0 +1,16 @@
+import "./App.css";
+import HabitForm from "./components/HabitForm";
+import HabitList from "./components/HabitList";
+import { Header } from "./components/Header";
+
+function App() {
+  return (
+    <div className="max-w-6xl mx-auto p-4 flex flex-col gap-4">
+      <Header />
+      <HabitForm />
+      <HabitList />
+    </div>
+  );
+}
+
+export default App;
